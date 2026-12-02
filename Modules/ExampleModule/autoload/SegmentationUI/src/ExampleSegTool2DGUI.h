@@ -15,7 +15,7 @@ found in the LICENSE file.
 
 #include <QmitkToolGUI.h>
 #include <QScopedPointer>
-#include <MitkExampleModuleExports.h>
+#include <MitkExampleModuleSegmentationUIExports.h>
 
 namespace Ui
 {
@@ -24,7 +24,7 @@ namespace Ui
 
 // Look into ExampleSegTool2D.h for more information.
 
-class MITKEXAMPLEMODULE_EXPORT ExampleSegTool2DGUI : public QmitkToolGUI
+class MITKEXAMPLEMODULESEGMENTATIONUI_EXPORT ExampleSegTool2DGUI : public QmitkToolGUI
 {
   Q_OBJECT
 

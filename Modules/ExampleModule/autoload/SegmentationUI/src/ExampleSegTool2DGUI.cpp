@@ -13,7 +13,7 @@ found in the LICENSE file.
 #include <ExampleSegTool2DGUI.h>
 #include <ui_ExampleSegTool2DGUI.h>
 
-MITK_TOOL_GUI_MACRO(MITKEXAMPLEMODULE_EXPORT, ExampleSegTool2DGUI, "")
+MITK_TOOL_GUI_MACRO(MITKEXAMPLEMODULESEGMENTATIONUI_EXPORT, ExampleSegTool2DGUI, "")
 
 ExampleSegTool2DGUI::ExampleSegTool2DGUI()
   : m_Ui(new Ui::ExampleSegTool2DGUI)

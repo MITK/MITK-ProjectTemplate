@@ -41,10 +41,13 @@ namespace us
 //     .xml. The file name is passed to the base class constructor
 //     without any extension, for example simply "Paint".
 //
-//   * Look into ExampleSegTool2DGUI.h for an example of how to provide
-//     a custom tool GUI. The naming is important and basically "equals"
-//     the class name of the tool class, suffixed by GUI. Don't forget
-//     the MITK_TOOL_GUI_MACRO in the implementation file of the tool GUI.
+//   * Look into autoload/SegmentationUI/src/ExampleSegTool2DGUI.h for an
+//     example of how to provide a custom tool GUI. The naming is important
+//     and basically "equals" the class name of the tool class, suffixed by
+//     GUI. Don't forget the MITK_TOOL_GUI_MACRO in the implementation file
+//     of the tool GUI. Keep the GUI in a module of its own that is
+//     auto-loaded with MitkSegmentationUI, so the module of the tool stays
+//     free of Qt widgets.
 //
 //   * Ensure that the module containing your tool is loaded at runtime
 //     before the MITK Segmentation Views are opened. Otherwise it cannot

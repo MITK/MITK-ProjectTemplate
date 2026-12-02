@@ -88,6 +88,15 @@ module providing the tool has to be loaded *before* the Segmentation view opens.
 That is exactly what the [eager-activation plugin](#eager-activation-plugin)
 guarantees.
 
+The tool's options panel,
+[`ExampleSegTool2DGUI`](../Modules/ExampleModule/autoload/SegmentationUI/src/ExampleSegTool2DGUI.h),
+is a Qt widget and therefore lives in a submodule of its own,
+[`autoload/SegmentationUI`](../Modules/ExampleModule/autoload/SegmentationUI).
+It is declared `AUTOLOAD_WITH MitkSegmentationUI`, so it loads together with
+the Segmentation views' own tool GUIs. The main module stays free of Qt
+widgets, which matters because the IO submodule loads it at every application
+start, including in command-line apps.
+
 ### Unit tests
 
 The [`test`](../Modules/ExampleModule/test) directory shows the MITK testing
