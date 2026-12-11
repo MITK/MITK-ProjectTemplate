@@ -7,7 +7,7 @@ Workbench, and trying the examples.
 
 The template has the same prerequisites as MITK itself (a C++20 compiler, a
 recent CMake, and Qt). See the
-[MITK build instructions](https://docs.mitk.org/nightly/BuildInstructionsPage.html)
+[MITK build instructions](https://docs.mitk.org/latest/BuildInstructionsPage.html)
 for the exact versions and platform notes. You do **not** need to build MITK
 separately: the MITK superbuild builds MITK and this template together.
 

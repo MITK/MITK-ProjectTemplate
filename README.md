@@ -71,7 +71,7 @@ applications.
   into your own project.
 
 Requirements and supported platforms match MITK itself; see the
-[MITK documentation](https://docs.mitk.org/nightly/).
+[MITK documentation](https://docs.mitk.org/latest/).
 
 ## License
 
